@@ -5,9 +5,9 @@
       "id": "stand-in",
       "name": "Stand-in game",
       "release": {
-        "version": "1.0.0",
-        "manifest": "https://github.com/brodie24chance-sudo/game-downloads/releases/download/stand-in-1.0.0/manifest.json",
-        "manifestSha256": "e888555f577a9caf43b0df8273d2c7eb2d23ff9ff1e17a3c9e9a2cce648f574d"
+        "version": "1.1.0",
+        "manifest": "https://github.com/brodie24chance-sudo/game-downloads/releases/download/stand-in-1.1.0/manifest.json",
+        "manifestSha256": "8c479a53f84786353bde65841b35e2466991a6bb2ca3ea6ebd7d2f3fd81af2ef"
       }
     }
   ]
