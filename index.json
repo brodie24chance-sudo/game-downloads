@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "hot-aisle",
+      "name": "Hot Aisle",
+      "image": {
+        "url": "https://raw.githubusercontent.com/brodie24chance-sudo/game-downloads/main/pictures/3e3eaf6af167d4a4.jpg",
+        "size": 321544,
+        "sha256": "3e3eaf6af167d4a466facda84be453f57f5deb2c0d493b213f695c4dc0f75ec6"
+      }
+    }
+  ]
+}
