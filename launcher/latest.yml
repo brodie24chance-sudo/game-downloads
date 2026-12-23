@@ -1,8 +1,8 @@
-version: 0.1.1
+version: 0.1.2
 files:
-  - url: https://github.com/brodie24chance-sudo/game-downloads/releases/download/launcher-0.1.1/Game-Launcher-Setup-0.1.1.exe
-    sha512: FZY8zkFJx0LcXw3Xs8IV6a2SEqqczbBsZIWkgCEAB6P9uc01rovFv3B5d7pG3KXEvaN6eEd/4A9eHs/7+yVNHA==
-    size: 113496059
-path: https://github.com/brodie24chance-sudo/game-downloads/releases/download/launcher-0.1.1/Game-Launcher-Setup-0.1.1.exe
-sha512: FZY8zkFJx0LcXw3Xs8IV6a2SEqqczbBsZIWkgCEAB6P9uc01rovFv3B5d7pG3KXEvaN6eEd/4A9eHs/7+yVNHA==
-releaseDate: '2026-12-23T03:13:02.347Z'
+  - url: https://github.com/brodie24chance-sudo/game-downloads/releases/download/launcher-0.1.2/Game-Launcher-Setup-0.1.2.exe
+    sha512: AdqR+eQwRK9/2W3DxPADz1kDnple3w1tfck47Lgu/fAghJe18X8QG8LQotVlvVQBm4i241otzl9dvRxbMRu+1g==
+    size: 113496275
+path: https://github.com/brodie24chance-sudo/game-downloads/releases/download/launcher-0.1.2/Game-Launcher-Setup-0.1.2.exe
+sha512: AdqR+eQwRK9/2W3DxPADz1kDnple3w1tfck47Lgu/fAghJe18X8QG8LQotVlvVQBm4i241otzl9dvRxbMRu+1g==
+releaseDate: '2026-12-23T03:23:14.612Z'
