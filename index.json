@@ -9,6 +9,20 @@
         "size": 321544,
         "sha256": "3e3eaf6af167d4a466facda84be453f57f5deb2c0d493b213f695c4dc0f75ec6"
       }
+    },
+    {
+      "id": "project-war",
+      "name": "Project War",
+      "image": {
+        "url": "https://raw.githubusercontent.com/brodie24chance-sudo/game-downloads/main/pictures/bdb8523272ebcb02.jpg",
+        "size": 304899,
+        "sha256": "bdb8523272ebcb026a0cf8ea977b0504533f56502952e3e2444a3fd402862b55"
+      },
+      "release": {
+        "version": "2027.01.01-1505",
+        "manifest": "https://github.com/brodie24chance-sudo/game-downloads/releases/download/project-war-2027.01.01-1505/manifest.json",
+        "manifestSha256": "05372113c311aab3154fa91b73168dddd429205a0dcaed02de835ff76a622ea7"
+      }
     }
   ]
 }
