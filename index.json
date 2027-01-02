@@ -19,9 +19,9 @@
         "sha256": "bdb8523272ebcb026a0cf8ea977b0504533f56502952e3e2444a3fd402862b55"
       },
       "release": {
-        "version": "2027.01.01-1857",
-        "manifest": "https://github.com/brodie24chance-sudo/game-downloads/releases/download/project-war-2027.01.01-1857/manifest.json",
-        "manifestSha256": "da24d4e17f5b452884e7e41bf881bd19830f37bc67abd1d7f70a6f918c695258"
+        "version": "2027.01.01-2039",
+        "manifest": "https://github.com/brodie24chance-sudo/game-downloads/releases/download/project-war-2027.01.01-2039/manifest.json",
+        "manifestSha256": "94a3094e10c36370b465e1e4042b6ad4c15d2e210e9bdcef770a33b825bebdf0"
       }
     }
   ]
